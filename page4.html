@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q2Drill2</title>
+
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+     <style>
+        body{
+            background-image: url('https://obmontessori.orangeapps.ph/landing/obmontessori/images/FV%20Facade.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;  
+        }
+        #enroll-form{
+          background-color: rgba(241, 236, 236, 0.8);
+ 
+        }
+     </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+
+    <a class="navbar-brand" href="#"><img src="https://files.orangeapps.ph/disk001/School_Files/1/school-66/school_profile/1724046763-1128.png" width="50px" height="50px"></a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="page2.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="page3.html">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="page4.html">Enroll</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="page5.html">Contact Us</a>
+        </li>
+      </ul>
+
+      <form class="d-flex">
+        <input class="form-control me-2" type="text" placeholder="Search">
+        <button class="btn btn-primary" type="button">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<br><br>
+
+    <img src="https://files.orangeapps.ph/disk001/School_Files/1/school-66/school_profile/1724046763-1128.png" width="100px" height="100px" class="float-start">
+
+    <h1 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: white;" class="mt-4"> OBMC Student Enrollment Form</h1>
+
+    <br>
+
+    <p style="color: white" class="float-center">Fill out this form to enroll for the upcoming school year!</p>
+
+  <div class="container text-dark" id="enroll-form">
+    <p class="float-start display-4"></p>
+    <br><br>
+
+    <h2>Student Information</h2>
+
+    <div class="row">
+      <div class="col">
+        <label for="fname">First Name</label>
+        <br>
+         <input id="fname" name="fname" type="text" placeholder="Enter First Name" class="form-control" required>
+      </div>
+
+      <div class="col">
+        <label for="lname">Last Name</label>
+        <br>
+         <input id="lname" name="lname" type="text" placeholder="Enter Last Name" class="form-control" required>
+    </div>
+
+    <div class="row">
+      <div class="col">
+        <label for="bday">Birth Date</label>
+        <input id="bday" name="bday" type="date" class="form-control" required>
+      </div>
+
+      <br>
+
+      <div class="col">
+        <label for="gender">Gender</label>
+        <input id="gender" name="gender" type="select"  class="form-control" required>
+        <select class="gender">
+          <option>Select...</option>
+          <option>Female</option>
+          <option>Male</option>
+        </select>
+      </div>
+
+      <br>
+
+      <div class="col">
+        <label for="glevel">Gender</label>
+        <input id="glevel" name="glevel" type="select" class="form-control"  required>
+        <select class="form-select" name="glevel">
+          <option>Select...</option>
+          <option>Casa</option>
+          <option>Grade School</option>
+          <option>Intermiediate</option>
+          <option>Junior Highschool</option>
+          <option>Senior Highschool</option>
+        </select>
+      </div>
+
+      <h2>Contact Details</h2>
+      <div class="row">
+        <div class="col">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="input" class="form-control" required>
+        </div>
+      </div>
+      <br>
+      <div class="row">
+        <div class="col">
+          <label for="number">Contact Number</label>
+          <input id="number" name="number" type="input" class="form-control" required>
+        </div>
+      </div>
+      <br>
+
+      <h2>Other Information</h2>
+      <div class="row">
+       
+          <label for="mode">Mode of Learning</label>
+          <input type="radio" class="form-check-input" id="rad2" name="Online" value="yes">
+          <label class="form-check-label" for="rad2">Online Classes</label>
+        </div>
+
+       
+          <input type="radio" class="form-check-input" id="rad2" name="Face-to-Face" value="yes">
+          <label class="form-check-label" for="rad2">Face-to-Face</label>
+        </div>
+
+        
+          <input type="checkbox" class="form-check-input" id="check1" name="confirm" value="yes">
+          <label class="form-check-label" for="check1">I confirm that the information is true and complete.</label>
+        
+      </div>
+
+      <div class="d-grid gap-3">
+        <button type="button" class="btn btn-primary btn-block">Submit Enrollment</button>
+      </div>
+
+    </div>
+    </div>
+    <br><br>
+
+  
+</div>
+
+</body>
+</html>
